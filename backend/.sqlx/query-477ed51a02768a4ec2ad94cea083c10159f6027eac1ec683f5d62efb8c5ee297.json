@@ -1,0 +1,15 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO event_cursors (source, cursor)\n           VALUES ($1, $2)\n           ON CONFLICT (source) DO UPDATE\n           SET cursor = $2, updated_at = NOW()",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Varchar",
+        "Text"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "477ed51a02768a4ec2ad94cea083c10159f6027eac1ec683f5d62efb8c5ee297"
+}

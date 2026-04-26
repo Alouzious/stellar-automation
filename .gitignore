@@ -1,0 +1,18 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Rust
+target/
+
+# Env
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

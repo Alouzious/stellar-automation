@@ -1,0 +1,46 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT wallet_id, available_xlm, reserve_floor_xlm, target_reserve_xlm, last_synced_at\n         FROM wallet_balances WHERE wallet_id = $1",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "wallet_id",
+        "type_info": "Uuid"
+      },
+      {
+        "ordinal": 1,
+        "name": "available_xlm",
+        "type_info": "Numeric"
+      },
+      {
+        "ordinal": 2,
+        "name": "reserve_floor_xlm",
+        "type_info": "Numeric"
+      },
+      {
+        "ordinal": 3,
+        "name": "target_reserve_xlm",
+        "type_info": "Numeric"
+      },
+      {
+        "ordinal": 4,
+        "name": "last_synced_at",
+        "type_info": "Timestamptz"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Uuid"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "18233a5a93b2ad74718db85fbd32bab66532483ae2c8298e79852862f0d4ecd6"
+}

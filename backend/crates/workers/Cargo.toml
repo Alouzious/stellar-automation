@@ -1,0 +1,23 @@
+[package]
+name = "workers"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+redis = { workspace = true }
+reqwest = { workspace = true }
+sqlx = { workspace = true }
+types = { path = "../types" }
+config = { path = "../config" }
+db = { path = "../db" }
+queue = { path = "../queue" }
+rule-engine = { path = "../rule-engine" }
+stellar-client = { path = "../stellar-client" }

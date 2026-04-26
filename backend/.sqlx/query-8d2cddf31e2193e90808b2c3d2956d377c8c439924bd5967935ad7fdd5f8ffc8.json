@@ -1,0 +1,69 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO events_ingested\n           (source, foreign_id, dedupe_key, topic, payload_jsonb, occurred_at)\n           VALUES ($1, $2, $3, $4, $5, $6)\n           ON CONFLICT (dedupe_key) DO NOTHING\n           RETURNING id, source, foreign_id, dedupe_key, topic,\n                     payload_jsonb, occurred_at, created_at",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "id",
+        "type_info": "Uuid"
+      },
+      {
+        "ordinal": 1,
+        "name": "source",
+        "type_info": "Varchar"
+      },
+      {
+        "ordinal": 2,
+        "name": "foreign_id",
+        "type_info": "Text"
+      },
+      {
+        "ordinal": 3,
+        "name": "dedupe_key",
+        "type_info": "Text"
+      },
+      {
+        "ordinal": 4,
+        "name": "topic",
+        "type_info": "Varchar"
+      },
+      {
+        "ordinal": 5,
+        "name": "payload_jsonb",
+        "type_info": "Jsonb"
+      },
+      {
+        "ordinal": 6,
+        "name": "occurred_at",
+        "type_info": "Timestamptz"
+      },
+      {
+        "ordinal": 7,
+        "name": "created_at",
+        "type_info": "Timestamptz"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Varchar",
+        "Text",
+        "Text",
+        "Varchar",
+        "Jsonb",
+        "Timestamptz"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "8d2cddf31e2193e90808b2c3d2956d377c8c439924bd5967935ad7fdd5f8ffc8"
+}

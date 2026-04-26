@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/automation-wallet",
+  "crates/fee-sponsor",
+]
+
+[workspace.dependencies]
+soroban-sdk = { version = "21.0.0", features = ["testutils"] }
+serde = { version = "1", features = ["derive"] }
